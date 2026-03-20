@@ -77,4 +77,4 @@ const AnalysisResults: React.FC<AnalysisResultsProps> = ({ result, references })
   );
 };
 
-export default AnalysisResults;
+export default React.memo(AnalysisResults);
